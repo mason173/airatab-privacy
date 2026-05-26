@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aira Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #172033;
+      --muted: #647087;
+      --line: #e3e8f0;
+      --accent: #2563eb;
+      --soft: #eef5ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      background: linear-gradient(180deg, #fbfcff 0%, var(--bg) 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 18px 45px rgba(23, 32, 51, 0.07);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.2;
+      color: var(--accent);
+    }
+
+    h2 {
+      margin: 30px 0 12px;
+      padding-left: 12px;
+      border-left: 4px solid var(--accent);
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    p,
+    ul {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      padding: 0.12em 0.38em;
+      border-radius: 6px;
+      background: #f1f4f8;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.94em;
+    }
+
+    .subtitle,
+    .muted {
+      color: var(--muted);
+    }
+
+    .subtitle {
+      margin-top: 8px;
+    }
+
+    .note {
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      background: var(--soft);
+      color: #1e40af;
+    }
+
+    .lang-switch {
+      appearance: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      font-size: 14px;
+      padding: 8px 14px;
+      white-space: nowrap;
+    }
+
+    .lang-switch:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 16px;
+      }
+
+      .container {
+        padding: 22px;
+        border-radius: 16px;
+      }
+
+      header {
+        flex-direction: column;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="page-title">Aira 隐私政策</h1>
+        <p id="subtitle-zh" class="subtitle">Minimal by Design. Powerful in Use.</p>
+        <p id="subtitle-en" class="subtitle hidden">Minimal by Design. Powerful in Use.</p>
+      </div>
+      <button class="lang-switch" type="button" onclick="toggleLanguage()">中文 / English</button>
+    </header>
+
+    <main id="content-zh">
+      <p class="muted">最后更新：2026 年 5 月 26 日</p>
+
+      <div class="note">
+        Aira 是本地优先的新标签页扩展。除非您主动使用联网功能或配置 WebDAV，同步与设置数据主要保存在您的浏览器本地。
+      </div>
+
+      <p>Aira（也称 Airatab，下称“本扩展”）重视您的隐私。本政策说明当前版本实际会处理哪些数据、为何需要相关浏览器权限，以及您可以如何控制这些数据。</p>
+
+      <h2>1. 本扩展处理的数据</h2>
+      <ul>
+        <li><strong>本地设置与快捷方式：</strong>快捷方式、场景、文件夹、搜索偏好、外观设置、语言、主题、时间显示、壁纸设置、图标缓存等数据会保存在浏览器本地存储或 IndexedDB 中。</li>
+        <li><strong>自定义壁纸：</strong>如果您上传或保存自定义壁纸，壁纸内容会保存在浏览器本地 IndexedDB 中。</li>
+        <li><strong>浏览器书签：</strong>本扩展可读取浏览器书签，用于搜索、打开、导入导出，以及在您开启 WebDAV 书签同步时生成同步数据。</li>
+        <li><strong>浏览历史与最近关闭记录：</strong>本扩展可读取浏览历史和最近关闭的标签页，用于在搜索框中提供本地搜索建议。</li>
+        <li><strong>打开中的标签页：</strong>本扩展可读取当前打开标签页的标题、网址和图标，用于标签页搜索、切换、避免重复打开 Aira 标签页，以及在弹出窗口中快速添加当前页面为快捷方式。</li>
+        <li><strong>WebDAV 配置：</strong>如果您配置 WebDAV，本扩展会在本地保存 WebDAV 地址、用户名、密码、同步开关、同步间隔和冲突处理设置。</li>
+      </ul>
+
+      <h2>2. 联网功能</h2>
+      <ul>
+        <li><strong>搜索提交：</strong>当您主动提交搜索时，查询会发送到您选择的搜索引擎或目标网站。</li>
+        <li><strong>远程搜索建议：</strong>当搜索建议功能需要远程建议时，本扩展会把当前查询词发送到 360 搜索建议接口；如果该接口不可用，可能回退到 Bing 搜索建议接口。</li>
+        <li><strong>Bing 壁纸：</strong>如果启用 Bing 壁纸，本扩展会访问 Bing 壁纸相关接口下载每日壁纸，并把壁纸缓存到本地。</li>
+        <li><strong>网站图标：</strong>为了显示快捷方式图标，本扩展可能访问快捷方式对应网站的常见 favicon 地址，并将成功获取的图标缓存到本地。</li>
+        <li><strong>WebDAV 同步：</strong>只有在您配置并启用 WebDAV 后，本扩展才会向您填写的 WebDAV 服务器读写书签同步文件。当前 WebDAV 同步重点处理浏览器书签数据，包括书签标题、网址、文件夹结构、顺序和同步元数据。</li>
+        <li><strong>AI 站点打开与填入：</strong>如果您主动使用“打开 AI 聊天”相关能力，本扩展会打开您选择的第三方 AI 服务，并可将您提供的提示词填入该站点。该内容会由对应第三方服务按其政策处理。</li>
+      </ul>
+
+      <h2>3. 浏览器权限说明</h2>
+      <ul>
+        <li><strong><code>search</code>：</strong>用于在您选择系统搜索引擎时通过浏览器搜索服务发起搜索。</li>
+        <li><strong><code>permissions</code>：</strong>用于检查或申请扩展运行所需的浏览器权限或站点访问权限。</li>
+        <li><strong><code>activeTab</code>：</strong>用于在您使用弹出窗口添加当前页面时读取当前标签页信息。</li>
+        <li><strong><code>bookmarks</code>：</strong>用于书签搜索、导入导出和 WebDAV 书签同步。</li>
+        <li><strong><code>history</code> 与 <code>sessions</code>：</strong>用于浏览历史建议和最近关闭标签页建议。</li>
+        <li><strong><code>tabs</code>：</strong>用于搜索和切换打开中的标签页、避免重复打开 Aira 标签页，以及打开第三方搜索或 AI 服务页面。</li>
+        <li><strong><code>scripting</code>：</strong>用于在您主动打开第三方 AI 聊天页面后注入提示或填入内容。</li>
+        <li><strong><code>identity</code>：</strong>当前版本未用于账号登录或 Google 登录；该权限不代表本扩展会收集 Google 账号数据。</li>
+        <li><strong>站点访问权限：</strong>用于访问搜索建议、搜索引擎、壁纸、网站图标、第三方 AI 站点，以及您自行配置的 WebDAV 服务器。</li>
+      </ul>
+
+      <h2>4. 我们不会做什么</h2>
+      <ul>
+        <li>不会出售您的数据。</li>
+        <li>不会提供 Aira 自建账号登录或云端账号同步功能。</li>
+        <li>不会在当前版本中使用 Google 登录，也不会收集 Google Drive、Gmail、通讯录、日历等 Google 数据。</li>
+        <li>不会收集精确地理位置；当前版本没有天气定位功能。</li>
+        <li>不会把您的书签、历史记录或打开标签页列表上传到 Aira 自建服务器。</li>
+        <li>不会在当前版本中提供匿名统计开关，也不会为了统计目的主动上传快捷方式域名。</li>
+      </ul>
+
+      <h2>5. 第三方服务</h2>
+      <p>根据您实际使用的功能，本扩展可能连接以下第三方服务：</p>
+      <ul>
+        <li>您选择的搜索引擎或目标网站。</li>
+        <li>360 搜索建议服务和 Bing 搜索建议服务。</li>
+        <li>Bing 壁纸相关服务。</li>
+        <li>快捷方式对应网站的 favicon 地址。</li>
+        <li>您主动打开的第三方 AI 聊天服务，例如 ChatGPT、Gemini、Claude、Grok、Kimi、Perplexity、豆包、DeepSeek、通义千问、腾讯元宝或 Copilot。</li>
+        <li>您自行配置的 WebDAV 服务商。</li>
+      </ul>
+
+      <h2>6. 您的控制权</h2>
+      <ul>
+        <li>您可以在浏览器扩展管理页禁用或移除本扩展。</li>
+        <li>您可以在设置中关闭 WebDAV 同步或删除 WebDAV 配置。</li>
+        <li>您可以选择是否使用 Bing 壁纸、自定义壁纸、浏览器书签搜索、浏览历史建议、标签页搜索和 AI 站点打开能力。</li>
+        <li>您可以通过浏览器自身的数据管理功能清除扩展本地存储数据。</li>
+      </ul>
+
+      <h2>7. 联系方式</h2>
+      <p>如果您对本隐私政策有疑问，请通过 GitHub 联系项目维护者：<a href="https://github.com/mason173">github.com/mason173</a></p>
+    </main>
+
+    <main id="content-en" class="hidden">
+      <p class="muted">Last updated: May 26, 2026</p>
+
+      <div class="note">
+        Aira is a local-first new tab extension. Unless you actively use network features or configure WebDAV, your sync and preference data primarily stays in your browser.
+      </div>
+
+      <p>Aira, also known as Airatab, respects your privacy. This policy explains what the current version actually handles, why browser permissions are used, and how you can control your data.</p>
+
+      <h2>1. Data This Extension Handles</h2>
+      <ul>
+        <li><strong>Local preferences and shortcuts:</strong> shortcuts, scenarios, folders, search preferences, appearance settings, language, theme, time display, wallpaper settings, and icon cache are stored in browser local storage or IndexedDB.</li>
+        <li><strong>Custom wallpapers:</strong> if you upload or save custom wallpapers, the wallpaper content is stored locally in browser IndexedDB.</li>
+        <li><strong>Browser bookmarks:</strong> the extension can read browser bookmarks for search, opening, import/export, and WebDAV bookmark sync when you enable it.</li>
+        <li><strong>Browsing history and recently closed sessions:</strong> the extension can read browsing history and recently closed tabs to provide local search suggestions.</li>
+        <li><strong>Open tabs:</strong> the extension can read titles, URLs, and icons of currently open tabs for tab search, switching, duplicate Aira tab prevention, and quickly adding the current page as a shortcut from the popup.</li>
+        <li><strong>WebDAV configuration:</strong> if you configure WebDAV, the extension stores the WebDAV URL, username, password, sync toggles, sync interval, and conflict policy locally.</li>
+      </ul>
+
+      <h2>2. Network Features</h2>
+      <ul>
+        <li><strong>Search submission:</strong> when you actively submit a search, your query is sent to the search engine or target site you selected.</li>
+        <li><strong>Remote search suggestions:</strong> when remote suggestions are needed, the extension sends the current query to the 360 search suggestion endpoint; if that endpoint is unavailable, it may fall back to Bing suggestions.</li>
+        <li><strong>Bing wallpaper:</strong> if Bing wallpaper is enabled, the extension contacts Bing wallpaper endpoints to download the daily wallpaper and caches it locally.</li>
+        <li><strong>Website icons:</strong> to show shortcut icons, the extension may request common favicon paths from the shortcut's website and cache successful icons locally.</li>
+        <li><strong>WebDAV sync:</strong> only after you configure and enable WebDAV does the extension read and write bookmark sync files on the WebDAV server you provide. Current WebDAV sync focuses on browser bookmarks, including bookmark titles, URLs, folder structure, order, and sync metadata.</li>
+        <li><strong>AI site opening and prompt filling:</strong> if you actively use AI chat opening features, the extension opens the third-party AI service you select and may fill the prompt you provide into that site. That content is handled by the relevant third-party service under its own policies.</li>
+      </ul>
+
+      <h2>3. Browser Permissions</h2>
+      <ul>
+        <li><strong><code>search</code>:</strong> used to submit searches through the browser search service when you choose the system search engine.</li>
+        <li><strong><code>permissions</code>:</strong> used to check or request browser permissions and site access needed by extension features.</li>
+        <li><strong><code>activeTab</code>:</strong> used to read the current tab when you add the current page from the popup.</li>
+        <li><strong><code>bookmarks</code>:</strong> used for bookmark search, import/export, and WebDAV bookmark sync.</li>
+        <li><strong><code>history</code> and <code>sessions</code>:</strong> used for browsing history suggestions and recently closed tab suggestions.</li>
+        <li><strong><code>tabs</code>:</strong> used to search and switch open tabs, avoid duplicate Aira tabs, and open third-party search or AI service pages.</li>
+        <li><strong><code>scripting</code>:</strong> used after you actively open a third-party AI chat page to inject a notice or fill content.</li>
+        <li><strong><code>identity</code>:</strong> not used by the current version for account login or Google Sign-In; this permission does not mean Aira collects Google account data.</li>
+        <li><strong>Host access:</strong> used for search suggestions, search engines, wallpaper, website icons, third-party AI sites, and the WebDAV server you configure.</li>
+      </ul>
+
+      <h2>4. What We Do Not Do</h2>
+      <ul>
+        <li>We do not sell your data.</li>
+        <li>We do not provide an Aira-hosted account login or cloud account sync feature.</li>
+        <li>We do not use Google Sign-In in the current version, and we do not collect Google Drive, Gmail, Contacts, Calendar, or similar Google data.</li>
+        <li>We do not collect precise location; the current version has no weather location feature.</li>
+        <li>We do not upload your bookmarks, browsing history, or open-tab list to an Aira-hosted server.</li>
+        <li>We do not provide an anonymous statistics toggle in the current version, and we do not upload shortcut domains for analytics purposes.</li>
+      </ul>
+
+      <h2>5. Third-Party Services</h2>
+      <p>Depending on the features you use, the extension may connect to:</p>
+      <ul>
+        <li>The search engine or target site you select.</li>
+        <li>360 search suggestion services and Bing search suggestion services.</li>
+        <li>Bing wallpaper services.</li>
+        <li>Favicon URLs on websites used by your shortcuts.</li>
+        <li>Third-party AI chat services that you actively open, such as ChatGPT, Gemini, Claude, Grok, Kimi, Perplexity, Doubao, DeepSeek, Qwen, Tencent Yuanbao, or Copilot.</li>
+        <li>The WebDAV provider you configure.</li>
+      </ul>
+
+      <h2>6. Your Controls</h2>
+      <ul>
+        <li>You can disable or remove the extension from your browser's extension management page.</li>
+        <li>You can turn off WebDAV sync or delete WebDAV settings in the extension settings.</li>
+        <li>You can choose whether to use Bing wallpaper, custom wallpaper, browser bookmark search, history suggestions, tab search, and AI site opening features.</li>
+        <li>You can clear extension local storage data through your browser's data management tools.</li>
+      </ul>
+
+      <h2>7. Contact</h2>
+      <p>If you have questions about this Privacy Policy, contact the project maintainer through GitHub: <a href="https://github.com/mason173">github.com/mason173</a></p>
+    </main>
+
+    <footer>&copy; 2026 Aira. All rights reserved.</footer>
+  </div>
+
+  <script>
+    function setLanguage(lang) {
+      const isZh = lang === 'zh';
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('subtitle-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('subtitle-en').classList.toggle('hidden', isZh);
+      document.getElementById('page-title').textContent = isZh ? 'Aira 隐私政策' : 'Aira Privacy Policy';
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+    }
+
+    function toggleLanguage() {
+      const isZh = !document.getElementById('content-zh').classList.contains('hidden');
+      setLanguage(isZh ? 'en' : 'zh');
+    }
+
+    window.onload = function() {
+      const language = navigator.language || navigator.userLanguage || 'zh-CN';
+      setLanguage(String(language).toLowerCase().startsWith('zh') ? 'zh' : 'en');
+    };
+  </script>
+</body>
+</html>
